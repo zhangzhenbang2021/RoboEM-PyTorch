@@ -1,0 +1,64 @@
+# Local Python and Conda environments
+.conda/
+.venv/
+venv/
+env/
+
+# Python build/runtime artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
+
+# Logs and temporary outputs
+*.log
+*.tmp
+*.bak
+ray_results/
+.cfut/
+
+# Upstream RoboEM supplementary code is not redistributed in this public repo.
+/auxiliaryMethods/
+/matlab/
+/pipeline/
+/python/helper_scripts/
+/python/jupyter/
+/python/libs/
+/python/tf_models/
+/python/requirements.txt
+
+# Original RoboEM tracer modules are expected from the official supplement.
+/python/RoboEM_Tracer/*
+!/python/RoboEM_Tracer/
+!/python/RoboEM_Tracer/tracer2_torch.py
+
+# Keep only the PyTorch overlay under python/torch_models.
+/python/torch_models/*
+!/python/torch_models/
+!/python/torch_models/RoboEM_TorchModel/
+/python/torch_models/RoboEM_TorchModel/__pycache__/
+/python/torch_models/RoboEM_TorchModel/*.egg-info/
+
+# Upstream example data, task files, and model binaries are not redistributed.
+/minimal_example/*
+!/minimal_example/
+!/minimal_example/run_roboem_torch.sh
+
+# Generated validation artifacts are reproducible and may contain upstream-model outputs.
+/note/*.npz
+/note/README_supp.md
